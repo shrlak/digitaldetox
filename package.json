@@ -1,0 +1,10 @@
+{
+  "name": "key-webapp",
+  "private": true,
+  "type": "module",
+  "description": "A tap-to-unlock digital detox web app, inspired by the Autonomous Key.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "generate-icons": "node scripts/generate-icons.mjs"
+  }
+}
